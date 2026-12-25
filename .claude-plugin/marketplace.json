@@ -1,0 +1,13 @@
+{
+  "name": "vibe-guide",
+  "owner": {
+    "name": "NguyenKien13688"
+  },
+  "plugins": [
+    {
+      "name": "vibe-guide",
+      "source": "./",
+      "description": "プログラミングを知らない人のための、案件の評価と進め方の案内"
+    }
+  ]
+}
